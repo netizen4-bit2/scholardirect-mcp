@@ -10,8 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/netizen4-bit/scholar_direct/stargazers"><img src="https://img.shields.io/github/stars/netizen4-bit/scholar_direct?style=for-the-badge&logo=github&color=1F4E79" alt="Stars"></a>
-  <a href="https://github.com/netizen4-bit/scholar_direct/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="License"></a>
+  <a href="https://github.com/netizen4-bit2/scholardirect-mcp/stargazers"><img src="https://img.shields.io/github/stars/netizen4-bit2/scholardirect-mcp?style=for-the-badge&logo=github&color=1F4E79" alt="Stars"></a>
+  <a href="https://github.com/netizen4-bit2/scholardirect-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="License"></a>
+  <a href="https://opencollective.com/alpai"><img src="https://img.shields.io/badge/Open_Collective-Destekle-3385FF?style=for-the-badge&logo=open-collective&logoColor=white" alt="Open Collective"></a>
   <a href="https://www.patreon.com/netizen4_bit"><img src="https://img.shields.io/badge/Patreon-Destek-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
   <a href="https://www.linkedin.com/in/nihatkasim"><img src="https://img.shields.io/badge/LinkedIn-Bağlantı-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
@@ -164,8 +165,8 @@ Veri gizliliği kuralına dikkat et: Tüm dosyalarımı yerel Masaüstü klasör
 ### 2. Elle (Manuel) Kurulum
 Repoyu klonlayın, Python bağımlılıklarını yükleyin ve Playwright tarayıcısını kurun:
 ```bash
-git clone https://github.com/netizen4-bit/scholar_direct.git
-cd scholar_direct
+git clone https://github.com/netizen4-bit2/scholardirect-mcp.git
+cd scholardirect-mcp
 pip install -r requirements.txt
 playwright install chromium
 ```
@@ -176,7 +177,7 @@ Google Antigravity kullanıyorsanız, hiçbir şeyi elle kurmanıza gerek yoktur
 ````markdown
 ScholarDirect MCP sunucusunu Antigravity ortamıma otomatik olarak kur ve bağla:
 
-1. https://github.com/netizen4-bit/scholar_direct adresindeki repoyu `~/.gemini/antigravity/scholar-direct-mcp` klasörüne klonla.
+1. https://github.com/netizen4-bit2/scholardirect-mcp adresindeki repoyu `~/.gemini/antigravity/scholar-direct-mcp` klasörüne klonla.
 2. `requirements.txt` dosyasındaki tüm kütüphaneleri yükle (`pip install -r requirements.txt`) ve Playwright Chromium tarayıcısının kurulu olduğundan emin ol (`playwright install chromium`).
 3. Sunucuyu Antigravity MCP yapılandırmasına (`~/.gemini/antigravity/config.json`) ekle:
    - Sunucu adı: `scholardirect`
@@ -188,6 +189,16 @@ ScholarDirect MCP sunucusunu Antigravity ortamıma otomatik olarak kur ve bağla
 ````
 
 Antigravity asistanı repoyu çekecek, `config.json` dosyasını yapılandıracak, eksik paketleri kuracak ve araçları kullanıma hazır hale getirecektir.
+
+---
+
+## 🖥️ Yerel İş Akışı İçin ALP AI Ajanik Terminalini Kullanın
+
+JSON dosyaları ile uğraşmadan doğrudan masaüstü arayüzü üzerinden akademik araştırma yapmak isterseniz, **ScholarDirect-MCP** aracını **[ALP (Agentic Local Processing) Terminal](https://github.com/netizen4-bit2/alpai)** ile çalıştırabilirsiniz:
+
+* **Tek Tıkla FastMCP Kurulumu:** `https://github.com/netizen4-bit2/scholardirect-mcp` adresini ALP'nin FastMCP Otomatik Yükleyicisine yapıştırarak 7 akademik araştırma aracını anında devreye alın.
+* **Sıfır Telemetri ve Tam Gizlilik:** Yerel Ollama modellerinizi ve bulut yapay zekâlarını Docker karmaşası olmadan doğrudan literatür ve bibliyometri araçlarınıza bağlayın.
+* 🔗 **[ALP Terminal v1.8 İndir (Windows Kurulum Sihirbazı & macOS DMG)](https://github.com/netizen4-bit2/alpai/releases/tag/v1.8)**
 
 ---
 

@@ -10,8 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/netizen4-bit/scholar_direct/stargazers"><img src="https://img.shields.io/github/stars/netizen4-bit/scholar_direct?style=for-the-badge&logo=github&color=1F4E79" alt="Stars"></a>
-  <a href="https://github.com/netizen4-bit/scholar_direct/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="License"></a>
+  <a href="https://github.com/netizen4-bit2/scholardirect-mcp/stargazers"><img src="https://img.shields.io/github/stars/netizen4-bit2/scholardirect-mcp?style=for-the-badge&logo=github&color=1F4E79" alt="Stars"></a>
+  <a href="https://github.com/netizen4-bit2/scholardirect-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="License"></a>
+  <a href="https://opencollective.com/alpai"><img src="https://img.shields.io/badge/Open_Collective-Support-3385FF?style=for-the-badge&logo=open-collective&logoColor=white" alt="Open Collective"></a>
   <a href="https://www.patreon.com/netizen4_bit"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"></a>
   <a href="https://www.linkedin.com/in/nihatkasim"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
@@ -164,8 +165,8 @@ Data privacy rule: Keep all files saved locally on my Desktop; do not leak data 
 ### 2. Manual Installation
 Clone the repository, install Python dependencies, and install the headless browser binary for Playwright:
 ```bash
-git clone https://github.com/netizen4-bit/scholar_direct.git
-cd scholar_direct
+git clone https://github.com/netizen4-bit2/scholardirect-mcp.git
+cd scholardirect-mcp
 pip install -r requirements.txt
 playwright install chromium
 ```
@@ -176,7 +177,7 @@ If you are using Google Antigravity, you can install and configure ScholarDirect
 ````markdown
 Install and configure the ScholarDirect MCP server into my Antigravity setup:
 
-1. Clone or pull the repository from https://github.com/netizen4-bit/scholar_direct into a permanent directory at `~/.gemini/antigravity/scholar-direct-mcp`.
+1. Clone or pull the repository from https://github.com/netizen4-bit2/scholardirect-mcp into a permanent directory at `~/.gemini/antigravity/scholar-direct-mcp`.
 2. Automatically install all missing Python dependencies from `requirements.txt` (`pip install -r requirements.txt`) and ensure Playwright Chromium is installed (`playwright install chromium`).
 3. Register the server in Antigravity's global MCP configuration (`~/.gemini/antigravity/config.json`):
    - Server name: `scholardirect`
@@ -188,6 +189,16 @@ Install and configure the ScholarDirect MCP server into my Antigravity setup:
 ````
 
 The agent will pull the repo, configure `config.json`, install all packages and Playwright browser binaries, mount the agent skills, and verify the tools end-to-end.
+
+---
+
+## 🖥️ Use ALP AI Agentic Terminal for Local Workflow
+
+Prefer an integrated desktop environment for your academic research without manual JSON editing? You can run **ScholarDirect-MCP** directly inside **[ALP (Agentic Local Processing) Terminal](https://github.com/netizen4-bit2/alpai)**:
+
+* **Zero-Setup FastMCP Auto-Installer:** Simply paste `https://github.com/netizen4-bit2/scholardirect-mcp` into ALP's 1-Click FastMCP Auto-Installer to activate all 7 academic research tools instantly.
+* **Sovereign & Local-First:** Execute automated literature searches, bibliometric gap analyses, and APA-7 formatting locally using Ollama or cloud LLMs with zero telemetry and full privacy.
+* 🔗 **[Download ALP Terminal v1.8 (Windows Setup & macOS DMG)](https://github.com/netizen4-bit2/alpai/releases/tag/v1.8)**
 
 ---
 
